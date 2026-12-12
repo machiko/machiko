@@ -25,11 +25,11 @@ Software Engineer & Systems Architect specializing in backend microservices, RES
 
 ### 📝 Selected Articles
 <!-- BLOG-POST-LIST:START -->
-- [我的大兵日記 第四十八周](https://medium.com/@reyes92/%E6%88%91%E7%9A%84%E5%A4%A7%E5%85%B5%E6%97%A5%E8%A8%98-%E7%AC%AC%E5%9B%9B%E5%8D%81%E5%85%AB%E5%91%A8-af8586d1ee3f?source=rss-f7e358f8b3be------2)
-- [我的大兵日記 第四十七周](https://medium.com/@reyes92/%E6%88%91%E7%9A%84%E5%A4%A7%E5%85%B5%E6%97%A5%E8%A8%98-%E7%AC%AC%E5%9B%9B%E5%8D%81%E4%B8%83%E5%91%A8-63c9c7d30ed2?source=rss-f7e358f8b3be------2)
-- [我的大兵日記 第四十六周](https://medium.com/@reyes92/%E6%88%91%E7%9A%84%E5%A4%A7%E5%85%B5%E6%97%A5%E8%A8%98-%E7%AC%AC%E5%9B%9B%E5%8D%81%E5%85%AD%E5%91%A8-acd3cfe09ce7?source=rss-f7e358f8b3be------2)
-- [我的大兵日記 第四十五周](https://medium.com/@reyes92/%E6%88%91%E7%9A%84%E5%A4%A7%E5%85%B5%E6%97%A5%E8%A8%98-%E7%AC%AC%E5%9B%9B%E5%8D%81%E4%BA%94%E5%91%A8-8d29c7eba832?source=rss-f7e358f8b3be------2)
-- [我的大兵日記 第四十四周](https://medium.com/@reyes92/%E6%88%91%E7%9A%84%E5%A4%A7%E5%85%B5%E6%97%A5%E8%A8%98-%E7%AC%AC%E5%9B%9B%E5%8D%81%E5%9B%9B%E5%91%A8-711e5d745e8e?source=rss-f7e358f8b3be------2)
+- [對不起，原來我不懂 — ES6 Modules（2026 重訪）](https://medium.com/i-%E7%99%BC%E5%AE%A2/%E5%B0%8D%E4%B8%8D%E8%B5%B7-%E5%8E%9F%E4%BE%86%E6%88%91%E4%B8%8D%E6%87%82-es6-modules-2026-%E9%87%8D%E8%A8%AA-803f84fd73f4?source=rss----9df0ef405a7d---4)
+- [我在 NARLabs 的開始](https://medium.com/i-%E7%99%BC%E5%AE%A2/%E6%88%91%E5%9C%A8-narlabs-%E7%9A%84%E9%96%8B%E5%A7%8B-b902396d3daa?source=rss----9df0ef405a7d---4)
+- [Microsoft Azure 新增權限帳號](https://medium.com/i-%E7%99%BC%E5%AE%A2/microsoft-azure-%E6%96%B0%E5%A2%9E%E6%AC%8A%E9%99%90%E5%B8%B3%E8%99%9F-44ecdd6e8710?source=rss----9df0ef405a7d---4)
+- [Notion AI 與 ChatGPT 之間的差異](https://medium.com/i-%E7%99%BC%E5%AE%A2/notion-ai-%E8%88%87-chatgpt-%E4%B9%8B%E9%96%93%E7%9A%84%E5%B7%AE%E7%95%B0-57bd35ea2db6?source=rss----9df0ef405a7d---4)
+- [我的 IT Manager 歷程 &lpar;四&rpar; 撞牆期](https://medium.com/i-%E7%99%BC%E5%AE%A2/%E6%88%91%E7%9A%84-it-manager-%E6%AD%B7%E7%A8%8B-%E5%9B%9B-%E6%92%9E%E7%89%86%E6%9C%9F-331c3abfa57e?source=rss----9df0ef405a7d---4)
 <!-- BLOG-POST-LIST:END -->
 
 ### 📊 GitHub Stats
